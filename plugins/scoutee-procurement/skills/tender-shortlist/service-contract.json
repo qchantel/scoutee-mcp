@@ -527,7 +527,7 @@
       {
         "name": "search_public_tenders",
         "title": "Search public tenders (free preview)",
-        "description": "Find open tender previews by keyword, country or budget, without an account. Up to 10 results/page and 3 pages; country counts cover the same matches. Full notices require workspace MCP; alerts and analysis require the Scoutee app. Each search spends one of two anonymous queries/hour/IP, shared with CPV and the website. When an anonymous result has quota.remaining=0, show its results and then explicitly tell the user, in their language, that their anonymous quota has been reached. Show a clickable 'Create a free account' link to https://scoutee.org/en/signup as the next step to continue now. Do the same on anonymous_query_exhausted; never hide the quota error or describe it as no matching results or a technical failure. Existing account holders should connect their account through workspace MCP. Account quotas still apply; do not promise unlimited access. Mention the anonymous reset time if they prefer to wait, and do not retry or switch tools.",
+        "description": "Find open tender previews (submission deadline not passed, or not published) by keyword, country or budget. Up to 10 results/page and 3 pages; country counts cover the same matches. Full notices require workspace MCP; alerts and analysis require the Scoutee app. Each search spends one of two anonymous queries/hour/IP, shared with CPV and the website. When an anonymous result has quota.remaining=0, show its results and then explicitly tell the user, in their language, that their anonymous quota has been reached. Show a clickable 'Create a free account' link to https://scoutee.org/en/signup as the next step to continue now. Do the same on anonymous_query_exhausted; never hide the quota error or describe it as no matching results or a technical failure. Existing account holders should connect their account through workspace MCP. Account quotas still apply; do not promise unlimited access. Mention the anonymous reset time if they prefer to wait, and do not retry or switch tools.",
         "inputSchema": {
           "properties": {
             "q": {
@@ -557,7 +557,7 @@
                 }
               ],
               "default": null,
-              "description": "Keywords matched as whole words (plural tolerated) in title, buyer or description, plus the cached translations of each keyword on the portals of that language — the way to search across countries without translating anything yourself. Several keywords widen the search (a notice matching any of them is returned).",
+              "description": "Keywords matched as whole words (plural tolerated) in title, buyer or description, plus their cached translations on portals of that language. Exact bilingual procurement labels supply missing translations. The response flags untranslated keywords. Several keywords widen the search (a notice matching any of them is returned).",
               "title": "Keyword"
             },
             "country": {
@@ -797,6 +797,18 @@
             }
           },
           "properties": {
+            "translation_notice": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Translation Notice"
+            },
             "items": {
               "items": {
                 "$ref": "#/$defs/PublicTender"
