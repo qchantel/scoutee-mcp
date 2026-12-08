@@ -2248,6 +2248,22 @@
                   ],
                   "title": "Deadline At"
                 },
+                "deadline_stage": {
+                  "anyOf": [
+                    {
+                      "enum": [
+                        "participation_request",
+                        "tender"
+                      ],
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "default": null,
+                  "title": "Deadline Stage"
+                },
                 "first_seen_at": {
                   "format": "date-time",
                   "title": "First Seen At",
@@ -3230,6 +3246,22 @@
                 }
               ],
               "title": "Deadline At"
+            },
+            "deadline_stage": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "participation_request",
+                    "tender"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Deadline Stage"
             },
             "first_seen_at": {
               "format": "date-time",
