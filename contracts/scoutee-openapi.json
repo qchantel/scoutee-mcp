@@ -852,6 +852,21 @@
             ],
             "title": "Deadline At"
           },
+          "deadline_stage": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "participation_request",
+                  "tender"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Deadline Stage"
+          },
           "first_seen_at": {
             "type": "string",
             "format": "date-time",
