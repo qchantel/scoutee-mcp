@@ -4,7 +4,7 @@
     ".claude-plugin/icon.svg": "6ee6572bb43b0941de6f572f9f47bb20540b2d7fa35414f15a69b63696976486",
     ".claude-plugin/plugin.json": "1394a6c34ea4fc13f61486e142e00da6e18ab92497f0fe9f33e0bb0ab42843da",
     ".mcp.json": "59d0301adebfb953c63b0533ff6bfbafec1e04a927b021beb77c538a61f2f842",
-    "README.md": "db312680bb38ae92d0c7bd2ccbe5dd17741d8eff76e2c7d6fed258b2720e4689",
+    "README.md": "4b59595ede1fcfa1f936faf605cbf4c7f5560af136589e3259b985d135d2bb38",
     "clients/codex-public-mcp.toml": "0509dbd3ebe96c9e43945d2cd0c754e31fd4b5ec00806712489f3a1086a02543",
     "clients/codex-workspace-mcp.toml": "b0402c268b4d2ef7e15f3cfb968cfc6e30534e8f027eb94bf3d873f1b1b04d24",
     "clients/cursor-public-mcp.json": "08a7e7bfea21d02be96d75785d224c4efadd1bac12e91942c9652e270d4d0f6c",
@@ -13,9 +13,9 @@
     "clients/vscode-public-mcp.json": "7be33d677ab23090295ce11b1a67b729c0a66d5378bb28f350b6cfd9e4c754b8",
     "clients/vscode-workspace-mcp.json": "faf54f12c65e9c649977ee4d03eec8b550d983b5d84cc30c7295161d40753127",
     "clients/workspace-mcp.json": "2229505d97e4361af7d1c640a1b5eda304a3ab9e5b2afd6847112af298654ada",
-    "contracts/scoutee-integrations.json": "c7d5ea2dd2b468a2f88356223e0bf62bb7efb1cb65f1e8ea895e9d17b56c967a",
-    "contracts/scoutee-openapi.json": "ae51bfdbc1768b4f11ecc9881fe06d737cd5e6c1f48150360e60e477a2c9b380",
-    "docker/scoutee/readme.md": "e98194e572eda4ac440fb7290d96a01b1e8348321f2b83a18276abff276ebfa7",
+    "contracts/scoutee-integrations.json": "290ed7b932d6bcd516ed1f269ced001c4cdf5f8d56be75afeaec4dec911a8d86",
+    "contracts/scoutee-openapi.json": "adc155dad133fff904425caad972330f3b17c99c856001d68ef04117ec63ff91",
+    "docker/scoutee/readme.md": "ef8e85aad84f426e290270199050058726f0c9d75ad6c8c49058fbfd0df8af7f",
     "docker/scoutee/server.yaml": "af1fc220ff296900e9d50b66b2f52b1ef0e3ee81bdda5503fad0604b63d1e94a",
     "docker/scoutee/tools.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
     "mcp-config.json": "59d0301adebfb953c63b0533ff6bfbafec1e04a927b021beb77c538a61f2f842",
@@ -26,10 +26,10 @@
     "plugins/scoutee-procurement/.claude-plugin/plugin.json": "1394a6c34ea4fc13f61486e142e00da6e18ab92497f0fe9f33e0bb0ab42843da",
     "plugins/scoutee-procurement/.codex-plugin/plugin.json": "d278dfeba8cd0290e128d82cdd88c12e6d61da5b3fbdfcdaa4547abecb75ba2e",
     "plugins/scoutee-procurement/.mcp.json": "59d0301adebfb953c63b0533ff6bfbafec1e04a927b021beb77c538a61f2f842",
-    "plugins/scoutee-procurement/skills/tender-shortlist/SKILL.md": "eaff827a5efe9105a9694fcd99775175041787500d1a9f7bdf8fe4f6471b0e45",
-    "plugins/scoutee-procurement/skills/tender-shortlist/service-contract.json": "c7d5ea2dd2b468a2f88356223e0bf62bb7efb1cb65f1e8ea895e9d17b56c967a",
+    "plugins/scoutee-procurement/skills/tender-shortlist/SKILL.md": "6bd0de4a8ac992934b20fc4dbfdb13a0d7fd8d9209a871f1c66cbc7e8f23a180",
+    "plugins/scoutee-procurement/skills/tender-shortlist/service-contract.json": "290ed7b932d6bcd516ed1f269ced001c4cdf5f8d56be75afeaec4dec911a8d86",
     "server.json": "5d7864bc34bd47a2480584667e858c41b4f7da9715cbbd7fb6a14497cacfc72a",
-    "skills/tender-shortlist/SKILL.md": "eaff827a5efe9105a9694fcd99775175041787500d1a9f7bdf8fe4f6471b0e45",
-    "skills/tender-shortlist/service-contract.json": "c7d5ea2dd2b468a2f88356223e0bf62bb7efb1cb65f1e8ea895e9d17b56c967a"
+    "skills/tender-shortlist/SKILL.md": "6bd0de4a8ac992934b20fc4dbfdb13a0d7fd8d9209a871f1c66cbc7e8f23a180",
+    "skills/tender-shortlist/service-contract.json": "290ed7b932d6bcd516ed1f269ced001c4cdf5f8d56be75afeaec4dec911a8d86"
   }
 }
